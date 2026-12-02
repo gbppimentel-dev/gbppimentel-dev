@@ -14,3 +14,7 @@ cloudflare/inquiries/.wrangler/
 /salt-light/
 /lifecity-attendance/
 # END OF FILE: HEARTS-CLOUDFLARE-R5
+
+# Generated development caches and macOS metadata
+.vite/
+.DS_Store
