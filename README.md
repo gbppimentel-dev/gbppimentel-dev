@@ -1,8 +1,6 @@
 # Glenn Pimentel · switsaur
 
-**random dev projects & passion projs**
-
-Web apps, useful little tools, interface experiments, and whatever catches my curiosity next. This is where I keep the things I build and the side quests I get into along the way.
+web apps, useful qol tools, interface experiments, and whatever catches my curiosity next. this is where I keep the things I build and the side quests I get into along the way.
 
 [Visit My Portfolio](https://gbppimentel-dev.github.io/gbppimentel-dev/) · [Browse My Repositories](https://github.com/gbppimentel-dev?tab=repositories)
 
