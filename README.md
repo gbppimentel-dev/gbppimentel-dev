@@ -19,6 +19,7 @@ Tools and references for playing above and exploring below on AYN Thor. Each rep
 | Project | Experience |
 | --- | --- |
 | [GBA-Duo BN6 PET Packs](https://github.com/gbppimentel-dev/gbaduo-bn6-pet-packs) | **GBA-Duo packs** for Mega Man Battle Network 6: Cybeast Gregar and Cybeast Falzar, with live PET dashboards, maps and game shortcuts. |
+| [Wild Companion](https://github.com/gbppimentel-dev/wild-companion) | Breath of the Wild companion mod for Peanuts Native, with a live Home Atlas, equipment, runes and quests. |
 | [Snap Companion](https://github.com/gbppimentel-dev/snap-companion) | New Pokémon Snap course maps, supported live tracking, Photodex records and LenTalk guides alongside Eden Duo. |
 | [Underworld Companion](https://github.com/gbppimentel-dev/underworld-companion) | Offline Hades I run readings, boon routes and completion tracking alongside GameNative. |
 | [New Eridu Companion](https://github.com/gbppimentel-dev/new-eridu-companion) | Zenless Zone Zero daily affairs, agents, account records and local game observations. Development preview. |
