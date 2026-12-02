@@ -6,6 +6,12 @@ The portfolio now uses one shared React application for desktop, tablet, and pho
 
 This section describes the current application. The older release notes below are retained as history and may describe features, assets, or limitations that have since changed.
 
+## Interface Preview
+
+[![Portfolio homepage](images/portfolio-preview.jpg)](https://gbppimentel-dev.github.io/gbppimentel-dev/)
+
+Local browser capture of the portfolio homepage. The profile README contains the wider project overview.
+
 ## Local development
 
 Use the Node.js version range in `package.json` (Node 20.19+ in the Node 20 series, or 22.12+ in supported newer releases).
