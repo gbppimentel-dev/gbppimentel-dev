@@ -18,7 +18,7 @@ React · TypeScript · Supabase<br>
 <a href="https://github.com/gbppimentel-dev/lifecity-attendance">Source & Setup</a> · <a href="https://lifecity-attendance.vercel.app/">Open App</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/gbppimentel-dev/new-eridu-companion"><img src="https://raw.githubusercontent.com/gbppimentel-dev/new-eridu-companion/166db0e3749c4e33b4497c642aa6bd1cb752b197/docs/images/today.png" width="200" alt="New Eridu daily affairs interface with illustrative account data"><img src="https://raw.githubusercontent.com/gbppimentel-dev/new-eridu-companion/166db0e3749c4e33b4497c642aa6bd1cb752b197/docs/images/combat.png" width="200" alt="New Eridu combat interface with simulated observations"></a><br>
+<div align="center"><a href="https://github.com/gbppimentel-dev/new-eridu-companion"><img src="https://raw.githubusercontent.com/gbppimentel-dev/new-eridu-companion/166db0e3749c4e33b4497c642aa6bd1cb752b197/docs/images/today.png" width="253" height="220" alt="New Eridu daily affairs interface with illustrative account data"></a></div>
 <b><a href="https://github.com/gbppimentel-dev/new-eridu-companion">New Eridu Companion</a></b><br>
 A second screen for Zenless Zone Zero: account records, daily planning, and opt-in routines on AYN Thor.<br><br>
 Java · Android · HTML/CSS/JavaScript<br>
