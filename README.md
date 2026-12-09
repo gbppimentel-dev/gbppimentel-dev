@@ -26,6 +26,7 @@ Lately I’ve been exploring game guides and second-screen experiences. These ar
 | Project | What It Does |
 | --- | --- |
 | [GBA-Duo BN6 PET Packs](https://github.com/gbppimentel-dev/gbaduo-bn6-pet-packs) | **GBA-Duo packs** for Mega Man Battle Network 6: Gregar and Falzar, with live PET dashboards, maps and game shortcuts. |
+| [Legends Z-A Companion](https://github.com/gbppimentel-dev/legends-za-companion) | Pokémon Legends: Z-A second-screen presentation fork for Peanuts Native, with team, living Pokédex, missions and navigation refinements. Development preview. |
 | [Wild Companion](https://github.com/gbppimentel-dev/wild-companion) | Breath of the Wild mod for Peanuts Native, with a live Home Atlas, equipment, runes and quests. |
 | [Snap Companion](https://github.com/gbppimentel-dev/snap-companion) | New Pokémon Snap maps, supported live tracking, Photodex records and LenTalk guides alongside Eden Duo. |
 | [Underworld Companion](https://github.com/gbppimentel-dev/underworld-companion) | Offline Hades I run readings, boon routes and completion tracking alongside GameNative. |
@@ -42,3 +43,7 @@ Game companions are independent fan projects. See their individual notices for t
 ## Working On This Repository
 
 This repository also hosts my portfolio app. Setup, architecture, validation notes and historical release notes live in the [Portfolio Development Guide](docs/PORTFOLIO.md). Application source stays in `src/`, static files in `public/`, supporting services in `cloudflare/`, and checks in `tests/` and `scripts/`.
+
+## AI-Assisted Development
+
+I use AI agents and coding assistants to help build, debug, and document parts of this project. My workflow includes setting requirements, providing context and prompts, reviewing changes, and iterating on the results. Existing upstream and third-party credits still apply.
