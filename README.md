@@ -4,7 +4,7 @@ I make web apps, Android tools, and game companions—usually for something I wa
 
 I also work at **Oracle NetSuite Philippines** as a Technical Support Engineer in **SuiteBuilder & Performance**.
 
-[Visit My Portfolio](https://gbppimentel-dev.github.io/gbppimentel-dev/) · [About Me](https://gbppimentel-dev.github.io/gbppimentel-dev/#about) · [NetSuite Experience & Training](https://gbppimentel-dev.github.io/gbppimentel-dev/#netsuite)
+[Visit My Portfolio](https://gbppimentel-dev.github.io/gbppimentel-dev/) · [About Me](https://gbppimentel-dev.github.io/gbppimentel-dev/#about) · [NetSuite](https://gbppimentel-dev.github.io/gbppimentel-dev/#netsuite)
 
 ## A Couple To Start With
 
